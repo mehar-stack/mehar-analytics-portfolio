@@ -1,0 +1,32 @@
+# HOW TO UPLOAD THIS PORTFOLIO TO GITHUB
+# =========================================
+# Run these commands in your terminal after downloading the ZIP
+
+# STEP 1: Create a new repo on GitHub
+# Go to https://github.com/new
+# Name it: marketing-analytics-portfolio
+# Set to Public, do NOT initialise with README (we have one)
+# Click "Create repository"
+
+# STEP 2: Unzip the downloaded file
+unzip marketing-analytics-portfolio.zip
+cd marketing-analytics-portfolio
+
+# STEP 3: Initialise git and push
+git init
+git add .
+git commit -m "Initial commit: Marketing Analytics Portfolio — Mehar Kaleel"
+git branch -M main
+git remote add origin https://github.com/YOUR_USERNAME/marketing-analytics-portfolio.git
+git push -u origin main
+
+# STEP 4: Add topics to your repo (on GitHub.com)
+# Go to your repo → click the gear icon next to "About"
+# Add topics: data-analytics, marketing-analytics, python, power-bi, sql, portfolio
+
+# STEP 5: Pin the repo to your GitHub profile
+# Go to your profile → click "Customize your pins" → select this repo
+
+# STEP 6: Add the GitHub link to your resume and LinkedIn
+# Resume: Add a "Portfolio" section with: https://github.com/YOUR_USERNAME/marketing-analytics-portfolio
+# LinkedIn: Add the link under Featured or in your About section
